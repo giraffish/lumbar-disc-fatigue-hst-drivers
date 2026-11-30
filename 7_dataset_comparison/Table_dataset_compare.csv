@@ -1,0 +1,4 @@
+﻿calibration set,n points,a,M0 (MPa),b,R2,RMSE,walking-only age,2 h/day,3 h/day,4 h/day,5 h/day
+"L4-L5 level-specific, general population",11,72.855,55.535,0.19571,0.9612,0.0388,79.95,76.02,74.26,72.63,71.22
+"All lumbar levels, general population",19,84.977,58.962,0.17428,0.8564,0.1016,80.76,76.77,75.02,73.36,71.88
+"All lumbar levels, patients with low back pain",6,93.240,61.130,0.24188,0.5047,0.0990,68.88,66.25,65.09,64.01,62.99

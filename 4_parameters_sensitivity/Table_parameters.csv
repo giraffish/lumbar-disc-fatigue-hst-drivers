@@ -1,0 +1,13 @@
+﻿parameter,unit,value,source
+sigma_u,MPa,6.25,"Assumed, after Motiwale et al."
+beta,-,2.5698,Fitted to corrected S-N data
+M0^beta/a,-,417.634,Identified combination from S-N data
+a,-,72.8550,Jointly calibrated on L4-L5 population data
+M0,MPa,55.5346,= (M0^beta/a * a)^(1/beta)
+b,-,0.19571,Jointly calibrated on L4-L5 population data
+r,-,0.50,"Assumed, after Motiwale et al."
+D_fail,-,0.80,Model-defined endpoint
+A,mm^2,1300,Assumed cross-sectional area
+f,Hz,5,Representative simulation frequency
+k,-,1.00,Assumed seat-to-spine transmissibility
+duty days,d/a,240,Assumed working days per year

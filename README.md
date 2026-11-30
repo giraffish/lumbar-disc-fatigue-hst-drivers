@@ -52,4 +52,4 @@ python 2_gait_calibration.py
 # ... and so on up to 9; each script can also be run on its own
 ```
 
-The scripts print intermediate results to the console. These printouts and the code comments are in Chinese.
+Each script prints its intermediate results to the console.

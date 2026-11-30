@@ -1,0 +1,13 @@
+﻿assumption,value,2 h/day,3 h/day,4 h/day,5 h/day
+Duty days per year,365,74.19,71.84,69.77,67.92
+Duty days per year,300,75.12,73.06,71.22,69.54
+Duty days per year,250,75.86,74.07,72.40,70.94
+Duty days per year,240,76.02,74.26,72.63,71.22
+Duty days per year,200,76.61,75.12,73.69,72.39
+Transmissibility k,1.0,76.02,74.26,72.63,71.22
+Transmissibility k,1.55,69.17,65.47,62.45,59.95
+Transmissibility k,2.0,62.30,57.41,53.60,50.58
+Frequency (Hz),4,76.74,75.29,73.94,72.63
+Frequency (Hz),5,76.02,74.26,72.63,71.22
+Frequency (Hz),6.3,75.09,73.02,71.16,69.46
+Frequency (Hz),8,73.94,71.47,69.35,67.44
